@@ -1,0 +1,67 @@
+{
+    "name": "donorconnect-classroom-template",
+    "version": "1.0.0",
+    "description": "Educational Next.js 14 CRM project for API development learning",
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint",
+        "test": "vitest",
+        "test:ui": "vitest --ui",
+        "test:coverage": "vitest --coverage",
+        "test:run": "vitest run",
+        "test:activity": "vitest run activity-*/tests/",
+        "test:activity-1": "vitest run activity-1/tests/",
+        "test:activity-3": "vitest run activity-3/tests/",
+        "test:activity-5": "vitest run activity-5/tests/",
+        "test:activity-7": "vitest run activity-7/tests/",
+        "test:client": "vitest run --reporter=verbose app/ components/",
+        "test:server": "vitest run --reporter=verbose app/api/ lib/",
+        "test:watch": "vitest --watch",
+        "test:watch-activity": "vitest --watch activity-*/tests/",
+        "db:push": "prisma db push",
+        "db:studio": "prisma studio",
+        "db:seed": "node prisma/seed.js",
+        "setup:tests": "./setup-tests.sh",
+        "activity:test-setup": "npm run setup:tests && npm run test:activity"
+    },
+    "dependencies": {
+        "next": "^14.0.0",
+        "react": "^18.0.0",
+        "react-dom": "^18.0.0",
+        "prisma": "^5.0.0",
+        "@prisma/client": "^5.0.0"
+    },
+    "devDependencies": {
+        "vitest": "^1.0.0",
+        "@vitest/ui": "^1.0.0",
+        "@vitejs/plugin-react": "^4.0.0",
+        "@testing-library/react": "^13.4.0",
+        "@testing-library/jest-dom": "^6.0.0",
+        "@testing-library/user-event": "^14.4.0",
+        "jsdom": "^23.0.0",
+        "eslint": "^8.0.0",
+        "eslint-config-next": "^14.0.0"
+    },
+    "keywords": [
+        "nextjs",
+        "education",
+        "api-development",
+        "classroom",
+        "crm",
+        "nonprofit",
+        "github-classroom",
+        "testing",
+        "vitest"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/LaunchPadPhilly/bc2-donor-connect-labs"
+    },
+    "license": "MIT",
+    "engines": {
+        "node": ">=18.0.0",
+        "npm": ">=9.0.0"
+    }
+}
