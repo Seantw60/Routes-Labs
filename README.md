@@ -33,25 +33,14 @@ The application will run at `http://localhost:3000`
 ## 📋 Project Structure
 
 ```
-├── Lesson-1/                          # Learning activities
-│   └── route.js                       # POST donation endpoint
-├── app/                               # Next.js app directory
-│   ├── layout.js                      # Root layout
-│   ├── page.js                        # Home page
-│   └── api/
-│       └── lessons/
-│           └── lesson-1/
-│               └── route.js           # API endpoint wrapper
-├── components/                        # React components
-├── lib/                               # Utility functions
-│   └── prisma.js                      # Prisma client singleton
-├── prisma/                            # Database schema
-│   └── schema.prisma                  # Data models
-├── tests/                             # Test suites
-│   └── activity-1.test.js             # Lesson 1 tests
-├── .env.example                       # Environment variables template
-├── package.json                       # Dependencies and scripts
-└── README.md                          # Documentation
+├── Lesson-1/           # First set of API activities
+│   └── route.js        # POST donation endpoint starter
+├── app/                # Next.js app directory
+├── components/         # React components
+├── lib/                # Utility functions and Prisma setup
+├── prisma/             # Database schema and migrations
+├── activity-*/         # Additional activity folders
+└── tests/              # Test suites
 ```
 
 ## 🎯 Learning Activities
